@@ -3,6 +3,7 @@
     "aovestdipaperino/tap",
     "chandlerroth/tap",
     "fenio/tap",
+    "junian/dotnet",
     "mattmc3/brews",
     "netbirdio/tap",
     "nohajc/anylinuxfs",
@@ -10,6 +11,7 @@
   ],
   "trustedcasks": [
     "fenio/tap/anylinuxfs-gui",
+    "https://codeberg.org/head1328/homebrew-soundwart/soundwart",
     "netbirdio/tap/netbird-ui",
     "wouterdebie/tap/davit"
   ],

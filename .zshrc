@@ -171,12 +171,12 @@ source $ZSH/oh-my-zsh.sh
   export PATH=`gem environment gemdir`/bin:$PATH
 fi
 export PATH=$PATH:/Applications/Araxis\ Merge.app/Contents/Utilities
+alias rmds="rg -uu --files -0 -g '.DS_Store' | xargs -0 rm -fv"
 
 alias pgtok="(az account get-access-token --resource https://ossrdbms-aad.database.windows.net --query accessToken --output tsv) | pbcopy"
 alias grep="/opt/homebrew/bin/rg"
-#alias bud="brew cleanup && brew update && brew upgrade && brew cleanup"
 source $HOME/.dotfiles/mybin/utils.sh
-
+export PGTOKEN_AZURE_CONFIG_DIR=~/.azure-jtb
 export JTB_PROJECTS="${JTB_PROJECTS:-$HOME/Projects/JTBates}"
 export JTB_SSH_KEY="${JTB_SSH_KEY:-$HOME/.ssh/github_jtb}"
 export PATH="$(brew --prefix)/opt/curl/bin:$PATH"

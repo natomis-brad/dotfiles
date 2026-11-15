@@ -43,31 +43,31 @@ gpt-6-astra = 1
 "gpt-6.1-sol" = 1
 
 [marketplaces.openai-bundled]
-last_updated = "2026-07-24T14:57:15Z"
+last_updated = "2026-11-06T19:02:18Z"
 source_type = "local"
 source = "/Users/brad/.codex/.tmp/bundled-marketplaces/openai-bundled"
 
 [marketplaces.caveman]
-last_updated = "2026-08-10T19:53:38Z"
-last_revision = "309834233183478e6fd7800d26e1fbaa6210274e"
+last_updated = "2026-11-06T19:01:50Z"
+last_revision = "4bf8898b31c93326a5e5d90999241a1c15b52ed2"
 source_type = "git"
 source = "https://github.com/JuliusBrussee/caveman.git"
 
 [marketplaces.claude-plugins-official]
-last_updated = "2026-08-10T19:53:46Z"
-last_revision = "920824c3e9509890fbec03ba6097014222393022"
+last_updated = "2026-11-06T19:02:06Z"
+last_revision = "a1ecfbc7f138a0ef455088f7f28cda2d22a0f853"
 source_type = "git"
 source = "https://github.com/anthropics/claude-plugins-official.git"
 
 [marketplaces.supergoal]
-last_updated = "2026-08-05T21:57:02Z"
-last_revision = "a8761ed5c5317e5f5f480b0f5069d97b146bf5b4"
+last_updated = "2026-11-06T19:02:08Z"
+last_revision = "ec2f6eb8eb3304a4ed32f1f18948a6c6198fcd67"
 source_type = "git"
 source = "https://github.com/robzilla1738/supergoal.git"
 
 [marketplaces.superpowers-marketplace]
-last_updated = "2026-08-10T19:53:48Z"
-last_revision = "7c77b4288d9bc9c7f3f7b347b00f9d51ec1d60af"
+last_updated = "2026-11-06T19:02:09Z"
+last_revision = "5c9072877417873fee42be1805aa776a453ec394"
 source_type = "git"
 source = "https://github.com/obra/superpowers-marketplace.git"
 
@@ -128,23 +128,23 @@ url = "https://developers.openai.com/mcp"
 
 [mcp_servers.node_repl]
 args = []
-command = "/Applications/Codex.app/Contents/Resources/cua_node/bin/node_repl"
+command = "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
 startup_timeout_sec = 120
 
 [mcp_servers.node_repl.env]
 NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS = "1000"
-NODE_REPL_NODE_MODULE_DIRS = "/Applications/Codex.app/Contents/Resources/cua_node/lib/node_modules"
-NODE_REPL_NODE_PATH = "/Applications/Codex.app/Contents/Resources/cua_node/bin/node"
+NODE_REPL_NODE_MODULE_DIRS = "/Applications/ChatGPT.app/Contents/Resources/cua_node/lib/node_modules"
+NODE_REPL_NODE_PATH = "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node"
 NODE_REPL_TRUSTED_CODE_PATHS = "/Users/brad/.codex"
 CODEX_HOME = "/Users/brad/.codex"
-NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "3fdfe9a7ad39456da69c5e8fa7bbf7229ec2fe9de5f4cf2e476166bf30a08a7e,6d25aa7656feac858f3a3bdaea5bcbab0dbfd426c9de8e6931ce90c399ee8e4f"
+NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "6d25aa7656feac858f3a3bdaea5bcbab0dbfd426c9de8e6931ce90c399ee8e4f,e13fd947e846d3d306e9249dd3c73d14931b6494803dbafb16cef85e6add9506"
 BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab"
 NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = "Control the in-app browser in conjunction with the Browser Plugin."
 NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = "Control the Chrome browser in conjunction with the Chrome Plugin. Prefer this method of controlling Chrome over alternatives (such as Computer Use) unless the user explicitly mentions an alternative."
 NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = "Control desktop apps on macOS through Computer Use."
 BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
-BROWSER_USE_CODEX_APP_VERSION = "26.721.31836"
-CODEX_CLI_PATH = "/Applications/Codex.app/Contents/Resources/codex"
+BROWSER_USE_CODEX_APP_VERSION = "26.721.41059"
+CODEX_CLI_PATH = "/Applications/ChatGPT.app/Contents/Resources/codex"
 
 [mcp_servers.computer-use]
 command = "./Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
@@ -209,7 +209,7 @@ SUPABASE_ACCESS_TOKEN = "sbp_959ad411b2366d496797f4e5c90125129734852e"
 
 [shell_environment_policy.set]
 BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab"
-NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "3fdfe9a7ad39456da69c5e8fa7bbf7229ec2fe9de5f4cf2e476166bf30a08a7e,6d25aa7656feac858f3a3bdaea5bcbab0dbfd426c9de8e6931ce90c399ee8e4f"
+NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "6d25aa7656feac858f3a3bdaea5bcbab0dbfd426c9de8e6931ce90c399ee8e4f,e13fd947e846d3d306e9249dd3c73d14931b6494803dbafb16cef85e6add9506"
 NODE_REPL_TRUSTED_CODE_PATHS = "/Users/brad/.codex"
 
 [desktop]
