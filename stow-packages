@@ -35,6 +35,6 @@ gh -> .config/gh
 git -> .config/git
 github-copilot -> .config/github-copilot
 homebrew -> .config/homebrew
-iterm2 -> .config/iterm2
 zed -> .config/zed
 zsh -> .config/zsh
+ghostty -> .config/ghostty

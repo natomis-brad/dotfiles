@@ -1,0 +1,9 @@
+# Carried over from iTerm
+font-family = Monaco
+font-size = 12
+
+# Fix unknown TERM on ssh hosts
+shell-integration-features = ssh-terminfo,ssh-env
+
+# Dropdown terminal, toggle with cmd+`
+keybind = global:cmd+grave_accent=toggle_quick_terminal

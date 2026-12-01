@@ -254,3 +254,7 @@ command = "/Users/brad/.local/bin/codebase-memory-mcp"
 
 [mcp_servers.codebase-memory-mcp.tools.get_code_snippet]
 approval_mode = "approve"
+
+[mcp_servers.solidcraft]
+command = "/Applications/SolidCraft.app/Contents/MacOS/solidcraft-cli"
+args = ["mcp"]
