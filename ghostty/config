@@ -7,3 +7,14 @@ shell-integration-features = ssh-terminfo,ssh-env
 
 # Dropdown terminal, toggle with cmd+`
 keybind = global:cmd+grave_accent=toggle_quick_terminal
+
+# Always dark, regardless of macOS appearance
+# swap via `ghostty +list-themes`; iterm-default lives in ~/.config/ghostty/themes/
+theme = TokyoNight
+
+# Quality of life
+window-save-state = always
+copy-on-select = true
+
+# Slow Keyboard Response
+macos-auto-secure-input = false
