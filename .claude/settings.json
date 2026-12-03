@@ -86,36 +86,6 @@
   },
   "model": "claude-opus-4-8",
   "hooks": {
-    "Notification": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/brad/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "PermissionRequest": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/brad/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "PostToolUse": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/brad/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
     "PreToolUse": [
       {
         "matcher": "Agent|Grep|Bash",
@@ -145,24 +115,6 @@
             "type": "command",
             "command": "~/.claude/hooks/cbm-code-discovery-gate",
             "timeout": 5
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/brad/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "SessionEnd": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/brad/.config/iterm2/cc-status"
           }
         ]
       }
@@ -211,14 +163,6 @@
             "command": "\"/Users/brad/.claude/hooks/context-mode-cache-heal.mjs\""
           }
         ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/brad/.config/iterm2/cc-status"
-          }
-        ]
       }
     ],
     "Stop": [
@@ -230,24 +174,6 @@
             "args": [
               "hook-stop"
             ]
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/brad/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
-    "StopFailure": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/brad/.config/iterm2/cc-status"
           }
         ]
       }
@@ -263,16 +189,6 @@
         ]
       }
     ],
-    "SubagentStop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/brad/.config/iterm2/cc-status"
-          }
-        ]
-      }
-    ],
     "UserPromptSubmit": [
       {
         "hooks": [
@@ -282,14 +198,6 @@
             "args": [
               "hook-prompt-submit"
             ]
-          }
-        ]
-      },
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/Users/brad/.config/iterm2/cc-status"
           }
         ]
       }
